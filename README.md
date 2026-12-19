@@ -1,6 +1,6 @@
 # 📚 Knowledge Hub
 
-> A full-stack personal knowledge management system to save, organize, tag, and search your favorite resources — articles, videos, links, and more.
+> A full-stack personal knowledge management system to save, organize, tag, and search your favorite resources — articles, videos, links, and more. 
 
 ---
 
